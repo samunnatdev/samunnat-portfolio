@@ -104,7 +104,7 @@ samunnattuladhar.me
 
 - Email: [samunnat.dev@gmail.com](mailto:samunnat.dev@gmail.com)
 - GitHub: [github.com/samunnatdev](https://github.com/samunnatdev)
-- LinkedIn: [Samunnat Tuladhar](https://www.linkedin.com/in/samunnat-tuladhar-3528b0408/)
+- LinkedIn: [Samunnat Tuladhar](https://www.linkedin.com/in/samunnat-tuladhar)
 
 ## License
 

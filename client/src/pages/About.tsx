@@ -15,7 +15,7 @@ export default function About() {
             <img className="about-photo" src={profileImage} alt="Samunnat Tuladhar" />
             <div className="aside-links">
               <a href="https://github.com/samunnatdev" target="_blank" rel="noreferrer"><Github size={15} /> GitHub <ArrowUpRight size={13} /></a>
-              <a href="https://www.linkedin.com/in/samunnat-tuladhar-3528b0408/" target="_blank" rel="noreferrer"><Linkedin size={15} /> LinkedIn <ArrowUpRight size={13} /></a>
+              <a href="https://www.linkedin.com/in/samunnat-tuladhar" target="_blank" rel="noreferrer"><Linkedin size={15} /> LinkedIn <ArrowUpRight size={13} /></a>
             </div>
           </aside>
           <div className="about-copy">

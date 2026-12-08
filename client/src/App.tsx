@@ -102,7 +102,7 @@ function SiteLayout({ children }: { children: ReactNode }) {
           </div>
           <div className="footer-links">
             <a href="https://github.com/samunnatdev" target="_blank" rel="noreferrer"><Github size={16} /> GitHub</a>
-            <a href="https://www.linkedin.com/in/samunnat-tuladhar-3528b0408/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
+            <a href="https://www.linkedin.com/in/samunnat-tuladhar" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
             <a href="mailto:samunnat.dev@gmail.com"><Mail size={16} /> Email</a>
           </div>
         </div>
